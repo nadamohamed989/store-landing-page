@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم النور — اطلب أونلاين</title>
+  <meta name="description" content="اطلب من مطعم النور في دقائق: منيو واضح، سلة طلبات، وتوصيل سريع.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">🍽️ <span id="store-name">مطعم النور</span></a>
+      <nav>
+        <a href="#menu">المنيو</a>
+        <a href="#about">عنّا</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+      <button id="cart-button" class="cart-button" type="button">
+        🛒 السلة <span id="cart-count" class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>أكل بيتي سخن، يوصلك في دقائق</h1>
+      <p>اختار من المنيو، كمّل طلبك في السلة، وابعهتلنا بضغطة واحدة على واتساب أو تيليجرام.</p>
+      <a class="cta" href="#menu">شوف المنيو واطلب</a>
+      <ul class="perks">
+        <li>🚚 توصيل سريع</li>
+        <li>💵 الدفع عند الاستلام</li>
+        <li>⭐ تقييم عملائنا 4.9</li>
+      </ul>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="menu">
+      <h2>المنيو</h2>
+      <div id="category-filters" class="filters"></div>
+      <div id="product-grid" class="grid"></div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>عنّا</h2>
+      <p>مطبخ عائلي بيقدّم أكلات شرقية وغربية بمكونات طازة كل يوم.
+         هدفنا بسيط: طلب سهل، أكل مظبوط، وتوصيل من غير لف ودوران.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <p>📞 <span id="phone-display"></span> · يوميًا من 11 صباحًا حتى 12 منتصف الليل</p>
+      <p class="muted">© <span id="year"></span> <span class="store-name-copy"></span> — كل الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-head">
+      <h2>سلة الطلبات</h2>
+      <button id="cart-close" type="button" aria-label="إغلاق">✕</button>
+    </div>
+    <div id="cart-items"></div>
+    <div class="cart-totals">
+      <p>المجموع الفرعي: <strong id="subtotal">0</strong></p>
+      <p>التوصيل: <strong id="delivery">0</strong></p>
+      <p class="grand">الإجمالي: <strong id="grand-total">0</strong></p>
+    </div>
+    <a id="checkout-whatsapp" class="checkout whatsapp" target="_blank" rel="noopener">إتمام الطلب على واتساب</a>
+    <a id="checkout-telegram" class="checkout telegram" target="_blank" rel="noopener">إتمام الطلب على تيليجرام</a>
+  </aside>
+  <div id="overlay" class="overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
